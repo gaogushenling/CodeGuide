@@ -355,13 +355,13 @@ module.exports = {
                                         link: 'https://ai-agent-guide.xiaofuge.cn/toy-agent/'
                                     },
                                     {
-                                        text: '进阶 - ToyHarness 马具工程，一套可视化智能体',
+                                        text: '应用 - ToyHarness 马具工程，一套可视化智能体',
                                         link: 'https://t.zsxq.com/EdNs3'
                                     },
                                 ]
                             },
                             {
-                                text: '创新类型（AI）', items: [
+                                text: '进阶学习（AI）', items: [
                                     {
                                         text: 'Java + DDD，1:1 复刻 Deepseek Harness 项目（更新中）',
                                         link: '/md/project/deepseek-harness-java/deepseek-harness-java.md'
@@ -423,6 +423,10 @@ module.exports = {
                             },
                             {
                                 text: '业务类型', items: [
+                                    {
+                                        text: '商城通用框架（大麦商城）',
+                                        link: '/md/project/xfg-sdd-framework/xfg-sdd-framework.md'
+                                    },
                                     {
                                         text: '拼团交易平台系统',
                                         link: '/md/project/group-buy-market/group-buy-market.md'
@@ -628,6 +632,7 @@ module.exports = {
                     "/md/project/big-market/": getBarBigMarket(),
                     "/md/project/s-pay-mall/": getBarSPayMall(),
                     "/md/project/group-buy-market/": getBarGroupBuyMarket(),
+                    "/md/project/xfg-sdd-framework/": getBarXfgSDDFramework(),
                     "/md/project/ai-knowledge/": getBarAiRagKnowledge(),
                     "/md/project/ai-agent-scaffold/": getBarAIAgentScaffold(),
                     "/md/project/walissh/": getBarWaLiSSH(),
@@ -2641,6 +2646,15 @@ function getBarWaLiCode() {
                 "part-2/第2-2节：动态模型配置切换.md",
             ]
         },
+        {
+            title: "3阶段 - ReAct",
+            collapsable: false,
+            sidebarDepth: 0,
+            children: [
+                "part-3/第3-1节：ReAct循环，骨架、任务拆解与AI调用.md",
+                "part-3/第3-2节：工具执行与循环决策.md",
+            ]
+        },
     ]
 }
 
@@ -2851,6 +2865,15 @@ function getBarDeepseekHarnessJava() {
                 "part-2/第2-2节：最小对话HTTP入口.md",
                 "part-2/第2-3节：最小SSE流式对话.md",
                 "part-2/第2-4节：适配器与协议路由工厂.md",
+            ]
+        },
+        {
+            title: "3阶段 - ReAct",
+            collapsable: false,
+            sidebarDepth: 0,
+            children: [
+                "part-3/第3-1节：Agent契约与ReactLoopAgent驱动骨架.md",
+                "part-3/第3-2节：工具调用与结果回填.md",
             ]
         },
     ]
@@ -3131,6 +3154,27 @@ function getBarGroupBuyMarket() {
                 "promotion/group-buy-market-v7.md",
             ]
         }
+    ]
+}
+
+function getBarXfgSDDFramework() {
+    return [
+        {
+            title: "介绍",
+            collapsable: false,
+            sidebarDepth: 0,
+            children: [
+                "xfg-sdd-framework.md",
+            ]
+        },
+        {
+            title: "二开场景",
+            collapsable: false,
+            sidebarDepth: 0,
+            children: [
+                "part-1/big-mall.md",
+            ]
+        },
     ]
 }
 
